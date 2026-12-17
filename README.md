@@ -48,10 +48,11 @@ flowchart TB
 
 ## Open source
 
-Practical, rigorous tools for ESG, valuation, accessibility, and AI-agent automation.
+Practical tools for security reporting, ESG, valuation, accessibility, and AI-agent automation.
 
 | Project | What it is |
 | --- | --- |
+| [OpenScan](https://github.com/simonmak-ascent/openscan) | Local security reporting with OWASP Top 10:2025 mapping, SARIF and PDF reports, and a [handoff template](https://simonmak-ascent.github.io/openscan/guides/reporting-handoff.html) for small teams |
 | [vision-driven-design](https://github.com/simonmak-ascent/vision-driven-design) | Spec-driven development methodology + MCP server (8 phases, 7 gates, bi-directional traceability) |
 | [startup-valuation](https://github.com/simonmak-ascent/startup-valuation) | 80+ startup valuation formulas + MCP server + AI-agent skills |
 | [intangible-valuation](https://github.com/simonmak-ascent/intangible-valuation) | Intangible-asset valuation library + MCP server |
